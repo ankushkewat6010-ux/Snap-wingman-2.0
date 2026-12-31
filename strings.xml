@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Reads visible on-screen text only when you tap the Wingman button. It does not send messages or store chat content.</string>
+</resources>
